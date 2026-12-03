@@ -48,9 +48,9 @@ Below you can find some of those tools:
   
 | Projects    | Description | Language |
 | -------- | ------- | ------- |
-| [pentest-triage-1](https://github.com/victorhfsilva/pentest-triage-1) | This is a pentest agent that triages scans files. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-triage-1) |
-| [pentest-agent-1](https://github.com/victorhfsilva/pentest-agent-1) | This is a cli pentest agent tool. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-1) |
+| [pentest-agent-2](https://github.com/victorhfsilva/pentest-agent-2) | This is a cli pentest agent tool. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-2) |
 | [skills-bundle-1](https://github.com/victorhfsilva/skills-bundle-1) | Web Hacking skills bundle. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/skills-bundle-1) |
+| [recon-workflow-1](https://github.com/victorhfsilva/recon-workflow-1) | This is a rayder workflow for recon. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/recon-workflow-1) |
 
 </div>
 
