@@ -67,6 +67,7 @@ Below you can find some of those tools:
 | [pentest-reports-1](https://github.com/victorhfsilva/pentest-reports-1) | Pentest reports extracted from hexbrainai. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-reports-1) |
 | [pentest-agent-disclosure-skills-1](https://github.com/victorhfsilva/pentest-agent-disclosure-skills-1) | Information disclousure skills. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-disclosure-skills-1) |
 | [pentest-agent-core-skills-2](https://github.com/victorhfsilva/pentest-agent-core-skills-2) | Core web pentest skills. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-core-skills-2) |
+| [pentest-agent-core-skills-2-opencode](https://github.com/victorhfsilva/pentest-agent-core-skills-2-opencode) | Core web pentest skills for opencode. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-core-skills-2-opencode) |
 | [mobile-agent-core-skills-1](https://github.com/victorhfsilva/mobile-agent-core-skills-1) | Core mobile pentest skills. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/mobile-agent-core-skills-1) |
 
 </div>
