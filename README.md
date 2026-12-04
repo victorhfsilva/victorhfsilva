@@ -47,13 +47,32 @@ Below you can find some of those tools:
   
 | Projects    | Description | Language |
 | -------- | ------- | ------- |
-| [pentest-agent-2](https://github.com/victorhfsilva/pentest-agent-2) | This is a cli pentest agent tool. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-2) |
-| [skills-bundle-1](https://github.com/victorhfsilva/skills-bundle-1) | Web Hacking skills bundle. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/skills-bundle-1) |
+| [pentest-agent-2](https://github.com/victorhfsilva/pentest-agent-2) | This is a cli pentest agent that tests websites. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-2) |
+| [mobile-agent-1](https://github.com/victorhfsilva/mobile-agent-1) | This is a cli pentest agent that tests android apks. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/mobile-agent-1) |
+| [white-box-agent-1](https://github.com/victorhfsilva/white-box-agent-1) | This is a cli pentest agent that tests git repositories. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/white-box-agent-1) |
 | [recon-workflow-1](https://github.com/victorhfsilva/recon-workflow-1) | This is a rayder workflow for recon. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/recon-workflow-1) |
 
 </div>
 
 <br>
+
+#### Knowledge Base
+
+<br>
+
+<div align="center">
+
+| Projects    | Description | Language |
+| -------- | ------- | ------- |
+| [pentest-reports-1](https://github.com/victorhfsilva/pentest-reports-1) | Pentest reports extracted from hexbrainai. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-reports-1) |
+| [pentest-agent-disclosure-skills-1](https://github.com/victorhfsilva/pentest-agent-disclosure-skills-1) | Information disclousure skills. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-disclosure-skills-1) |
+| [pentest-agent-core-skills-2](https://github.com/victorhfsilva/pentest-agent-core-skills-2) | Core web pentest skills. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-core-skills-2) |
+| [mobile-agent-core-skills-1](https://github.com/victorhfsilva/mobile-agent-core-skills-1) | Core mobile pentest skills. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/mobile-agent-core-skills-1) |
+
+</div>
+
+<br>
+
 
 ---
 
