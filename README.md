@@ -51,7 +51,7 @@ Below you can find some of those tools:
 | [mobile-agent-1](https://github.com/victorhfsilva/mobile-agent-1) | This is a cli pentest agent that tests android apks. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/mobile-agent-1) |
 | [white-box-agent-1](https://github.com/victorhfsilva/white-box-agent-1) | This is a cli pentest agent that tests git repositories. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/white-box-agent-1) |
 | [recon-workflow-1](https://github.com/victorhfsilva/recon-workflow-1) | This is a rayder workflow for recon. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/recon-workflow-1) |
-| [white-box-workflows-1](https://github.com/victorhfsilva/white-box-workflows-1) | This is are scripts used for white box and reverse engineering workflows. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/white-box-workflows-1) |
+| [white-box-workflows-1](https://github.com/victorhfsilva/white-box-workflows-1) | This are scripts used for white box and reverse engineering workflows. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/white-box-workflows-1) |
 
 
 </div>
