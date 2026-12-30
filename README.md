@@ -58,6 +58,21 @@ Below you can find some of those tools:
 
 <br>
 
+#### Pentest Agent v3
+
+<br>
+
+<div align="center">
+  
+| Projects    | Description | Language |
+| -------- | ------- | ------- |
+| [pentest-agent-v3](https://github.com/victorhfsilva/pentest-agent-v3) | This is a web based pentest agent that tests websites, apks and repositories. | ![language](https://img.shields.io/github/languages/top/victorhfsilva/pentest-agent-v3) |
+
+
+</div>
+
+<br>
+
 #### Knowledge Base
 
 <br>
